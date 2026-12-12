@@ -5,6 +5,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [Unreleased]
+
+### Removed
+- `resumes/general/satyamtg_resume_general.pdf`: the stale single-file résumé from before the variant structure (it still listed SDE II as current and the old claims). It remains in git history.
+
+---
+
 ## [2026.12.12] — 2026-12-12
 
 ### Fixed
@@ -47,4 +54,4 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [2025.x] — legacy (prior to 2026.07.19)
 
-- `resumes/general/satyamtg_resume_general.pdf` — single flat PDF (superseded by above structure)
+- `resumes/general/satyamtg_resume_general.pdf` — single flat PDF (superseded by above structure; removed, see Unreleased)
