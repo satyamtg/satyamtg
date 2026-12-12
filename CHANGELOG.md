@@ -5,6 +5,23 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [2026.12.12] — 2026-12-12
+
+### Fixed
+- Education: "Expected June 2021" → "June 2021" (all 4 variants)
+- CV, SDE II: removed "cutting third-party integration time by 30x" from the Care Plan & Loyalty bullet; the 30x applies only to the SDE I partner-onboarding system
+- SDE III: replaced the rounded "30%+ throughput" with the measured figures from the paper (31.8% shorter PR review cycles, 28% more code shipped; arXiv:2509.19708)
+- Open Source (GSoC): "~10x" printed as a blank gap (a bare `~` is a non-breaking space in LaTeX); now renders as ∼10x
+
+### Added
+- SDE II: restored the multi-model backend bullet (typed, stateless, region-aware rate limiting, prompt caching; latency and errors cut by 60%+) that was dropped in the 2026.07.19 rewrite
+
+### Changed
+- 1-page résumé: the SDE III adoption bullet and the restored SDE II backend bullet use shorter wording so the page stays at one page; the CV keeps the full wording
+- Rebuilt all 4 PDFs with TeX Live 2026; the original sources, rebuilt with the same toolchain, produced text identical to the previous PDFs
+
+---
+
 ## [2026.07.19] — 2026-07-19
 
 ### Added
