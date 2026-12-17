@@ -5,7 +5,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
-## [Unreleased]
+## [2026.12.17] — 2026-12-17
+
+### Fixed
+- Education: CGPA corrected from 9.26 to 9.17 (all 4 variants); PDFs rebuilt. No other text changed.
 
 ### Removed
 - `resumes/general/satyamtg_resume_general.pdf`: the stale single-file résumé from before the variant structure (it still listed SDE II as current and the old claims). It remains in git history.
@@ -54,4 +57,4 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [2025.x] — legacy (prior to 2026.07.19)
 
-- `resumes/general/satyamtg_resume_general.pdf` — single flat PDF (superseded by above structure; removed, see Unreleased)
+- `resumes/general/satyamtg_resume_general.pdf` — single flat PDF (superseded by above structure; removed in 2026.12.17)
