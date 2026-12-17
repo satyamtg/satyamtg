@@ -21,10 +21,10 @@ I build the infrastructure that helps teams ship AI agents and makes engineers f
 
 ## What I'm working on
 
-- **Multi-agent orchestration framework**: durable sessions, resumable and branchable threads, and context compaction. It is the core layer across 6+ internal AI products at 1mg.
+- **Multi-agent orchestration**: durable sessions, resumable threads and context compaction for AI agent systems.
 - **Autonomous coding agents**: async execution, real-time progress streaming, and pause, resume and cancel.
-- **1mg MCP**: an authenticated MCP server exposing commerce tools (product search, cart, checkout, order tracking).
-- **DeputyDev's code-intelligence layer**: Tree-sitter parsing, semantic vector search, and multi-provider LLM routing with fallback.
+- **MCP servers**: authenticated tool servers that let AI clients take actions on real platforms.
+- **Code intelligence**: parsing, semantic search and multi-provider LLM routing for developer tools.
 
 ## Selected work
 
