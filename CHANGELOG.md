@@ -5,6 +5,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [2026.12.19] — 2026-12-19
+
+### Changed
+- SDE III: the catalog system now has its own bullet as PULSE, second in the list: live multi-agent catalog creation and audit with human approval, showcased at Tata InnoVista 2026
+- CV: two PULSE bullets replace the previous catalog bullet
+- 1-page résumé: removed the catalog clause from the 1mg MCP bullet and shortened "core orchestration layer" to "core layer", so it stays at one page
+
+---
+
 ## [2026.12.17] — 2026-12-17
 
 ### Fixed
