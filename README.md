@@ -50,6 +50,6 @@ B.Tech in Computer Science, IIIT Kalyani · Smart India Hackathon 2020 national 
 
 ## Connect
 
-Open to interesting roles, collaborations, and conversations about AI and developer tooling.
+Open to interesting collaborations and conversations about AI and developer tooling.
 
 [Portfolio](https://satyamtg.github.io) · [LinkedIn](https://www.linkedin.com/in/satyamtg) · [Twitter/X](https://twitter.com/satyamtg) · [Email](mailto:io.satyamtg@gmail.com) · [Resume (PDF)](https://github.com/satyamtg/satyamtg/releases/latest/download/resume-modern.pdf)
